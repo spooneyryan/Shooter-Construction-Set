@@ -90,6 +90,30 @@ If `npm install` fails on the `@ccllc` scope, the feed token is missing or
 expired — that is an environment problem, not a code problem. Say so rather
 than working around it.
 
+## Built on GameBase: read its guide for agents
+
+`@ccllc/arcade` and `@ccllc/studio` are GameBase packages, and GameBase has a
+guide written for an agent building on them. Nothing in this file repeats it:
+
+<https://github.com/spooneyryan/GameBase-public/blob/main/AGENTS.md>
+
+Read it before choosing, adding or working around a GameBase API. Section 1
+is the map of the packages, section 2 is which piece to reach for when and
+the rules behind that, and section 4 is the procedure for co-op. Section 3
+is about adding GameBase to a project, which this one has done: *The
+private feed*, above, says how it takes the packages.
+
+- The reference for each import is the package's own README, at
+  `node_modules/@ccllc/<package>/README.md`. Where a guide and an installed
+  `.d.ts` disagree, the declaration is right.
+- That address holds the guide as of GameBase's latest release. The version
+  this project is on is in `package.json`, so a piece the guide names may be
+  newer than what is installed: look in the installed package before using
+  it.
+- Something missing or wrong in GameBase is changed in GameBase, and arrives
+  here as a new version. Its source is never copied into this repository's
+  own.
+
 ## Vendored: @electricblazor/react
 
 Starline's frame is the construction-set shell's (GameBase's `docs/SHELL.md`):

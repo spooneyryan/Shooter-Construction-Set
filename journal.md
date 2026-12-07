@@ -1310,3 +1310,24 @@ the shared store, and a `starline-level` file imported as a one-level game.
 As a room under the GameBase app, the static export hydrated with stored
 widths of 380 and 300, the rate readout and a 125% text size, with no
 hydration error. Not seen by hand: a real drag of a rail, gamepad play.
+
+## 2026-12-07 — The guide sends an agent to GameBase's
+
+Ryan asked whether there was a good guide for agents tasked with using
+GameBase. There is one, the first four sections of GameBase's `AGENTS.md`,
+and nothing in a project built on GameBase led to it: no consumer's guide
+linked it, and an installed package carried no pointer. He said to add
+them, in the packages and in the consumer projects.
+
+`AGENTS.md` here gained a section, *Built on GameBase: read its guide for
+agents*. It gives the address of the guide in GameBase's
+public copy, which asks for no account; says which sections matter to a
+project that already has the packages; names the installed package README
+as the reference for each import; and repeats the rule that a change to
+GameBase is made in GameBase.
+
+**Proof.** Words only: no code, dependency or build file changed. The
+address answers 200 without an account, and each local path the section
+names exists in this checkout. **Not done:** nothing was pushed, and the
+pointers GameBase's own package READMEs gained the same day reach this
+project only with a later GameBase version.
